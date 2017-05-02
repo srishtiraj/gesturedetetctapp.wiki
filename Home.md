@@ -1,22 +1,13 @@
-Welcome to the gesturedetetctapp wiki!
+Gesture Detect And Speech to Text App
+Abstract
 
-Constructor of TextToSpeech class:  TextToSpeech(Context context, TextToSpeech.OnInitListener)
-
-Methods of TextToSpeech class : 
-1) int speak (String text, int queueMode, HashMap params): converts the text into speech. Queue Mode may be QUEUE_ADD or QUEUE_FLUSH. Request parameters can be null, KEY_PARAM_STREAM, KEY_PARAM_VALUME etc.
-2) int setSpeechRate(float speed): it sets the speed for the speech.
-
-3) int setPitch(float speed): it sets the pitch for the speech.
-
-4) int setLanguage (Locale loc): it sets the locale specific language for the speech.
-
-5) void shutdown(): it releases the resource set by TextToSpeech Engine.
-
-6) int stop(): it interrupts the current utterance (whether played or rendered to file) and discards other utterances in the queue.
-
-TextToSpeech.OnInitListener Interface: You need to implement TextToSpeech.OnInitListener interface, for performing event handling on TextToSpeech engine.
-
-Method of TextToSpeech.OnInitListener Interface: There is only one method in this interface.
-
-Method	Description:
-void onInit (int status) Called to signal the completion of the TextToSpeech engine initialization. The status can be SUCCESS or ERROR.
+Applications are becoming more feasible and easy to use these days so
+that the users can have a better experience. So while sending any textual
+material one has to type in the content on the keyboard. But when the
+user can use gestures, that is, a swipe of his nger can detect the text
+content. This is also where text to speech comes into the picture, where
+any typed text will be converted into speech to make it easily audible
+to everyone. So that is exactly what our application does. We have
+created a common user interface by integrating gesture detect and text
+to speech functionalities to create a single app where the user can select
+which feature they want to use.
